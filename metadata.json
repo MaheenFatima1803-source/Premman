@@ -1,0 +1,6 @@
+{
+  "name": "Premaman Pizza",
+  "description": "An animated rustic Italian wood-fired pizzeria experience featuring tiny 3D chefs building pizza step by step, interactive oven flames, scroll choreography, and online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
