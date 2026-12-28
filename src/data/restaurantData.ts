@@ -77,11 +77,13 @@ export interface CartItem {
   quantity: number;
 }
 
+const ASSET_BASE = import.meta.env.BASE_URL;
+
 export const HERO_IMAGES = {
-  diningHall: '/assets/aistudio/image_c8017148.png',
-  miniChefsWorkshop: '/assets/aistudio/image_36e955af.png',
-  masterChefToss: '/assets/aistudio/image_2dde3cef.png',
-  ovenFlameBake: '/assets/aistudio/image_4b20ce24.png',
+  diningHall: `${ASSET_BASE}assets/aistudio/image_c8017148.png`,
+  miniChefsWorkshop: `${ASSET_BASE}assets/aistudio/image_36e955af.png`,
+  masterChefToss: `${ASSET_BASE}assets/aistudio/image_2dde3cef.png`,
+  ovenFlameBake: `${ASSET_BASE}assets/aistudio/image_4b20ce24.png`,
 } as const;
 
 export const PIZZA_STAGES: PizzaProcessStage[] = [
